@@ -1,0 +1,16 @@
+name: apiverve_unixtimestamp
+description: "Unix Timestamp Converter converts Unix timestamps into formatted dates and parses ISO 8601 strings back into epoch seconds. Responses break down dates into ISO 8601, RFC 2822, simple time strings, individual calendar components like year, month and hour, plus the day of the year. Paid plans add the ISO week, and an IANA timezone to also get the same moment in local time with its UTC offset, abbreviation and daylight saving flag."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/unixtimestamp?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/unixtimestamp-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
