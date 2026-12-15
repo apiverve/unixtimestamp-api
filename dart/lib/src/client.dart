@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [timestamp] (required) - Unix timestamp to convert [format: timestamp]
-/// * [format] - Timestamp format
+/// * [format] - Timestamp format. When omitted, a value of 13 or more digits is read as milliseconds and the response adds timestamp_format_detected: true
 /// * [timezone] - IANA timezone (e.g. America/New_York) or a UTC/GMT-prefixed fixed offset (e.g. UTC+05:30) to also show the moment in, returned as a local block [format: timezone]
 class UnixtimestampClient {
   final String apiKey;
