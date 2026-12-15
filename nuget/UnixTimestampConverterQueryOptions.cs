@@ -17,7 +17,7 @@ namespace APIVerve.API.UnixTimestampConverter
         public string Timestamp { get; set; }
 
         /// <summary>
-        /// Timestamp format
+        /// Timestamp format. When omitted, a value of 13 or more digits is read as milliseconds and the response adds timestamp_format_detected: true
         /// </summary>
         [JsonProperty("format")]
         public string Format { get; set; }
