@@ -40,7 +40,10 @@ paths:
           schema:
             type: string
           required: false
-          description: Timestamp format
+          description: >-
+            Timestamp format. When omitted, a value of 13 or more digits is read
+            as milliseconds and the response adds timestamp_format_detected:
+            true
           example: seconds
         - name: timezone
           in: query
